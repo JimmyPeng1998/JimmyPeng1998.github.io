@@ -1,0 +1,5 @@
+!build.sh
+*.fdb_latexmk
+*.fls
+*.xdv
+*.bibtex-backup
